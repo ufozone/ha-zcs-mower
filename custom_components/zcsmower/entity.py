@@ -10,9 +10,6 @@ from homeassistant.core import (
 from homeassistant.const import (
     ATTR_NAME,
     ATTR_STATE,
-    ATTR_MANUFACTURER,
-    ATTR_MODEL,
-    ATTR_SW_VERSION,
 )
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.helpers.device_registry import (
@@ -30,6 +27,9 @@ from .const import (
     DOMAIN,
     ATTR_IMEI,
     ATTR_SERIAL_NUMBER,
+    ATTR_MANUFACTURER,
+    ATTR_MODEL,
+    ATTR_SW_VERSION,
     ATTR_ERROR,
     ATTR_AVAILABLE,
     ATTRIBUTION,
